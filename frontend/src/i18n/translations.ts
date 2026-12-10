@@ -11855,6 +11855,46 @@ export const translations: Record<string, Record<"zh" | "en", string>> = {
     zh: "校准提示",
     en: "Calibration notes",
   },
+  calibration_warning_saturated: {
+    zh: "该耗材色彩饱和度很高，能非常纯正地呈现耗材原本的颜色（正常特性，无需处理）",
+    en: "Highly saturated colour: reproduces the filament's pure hue well (normal, no action needed).",
+  },
+  calibration_warning_patch_order: {
+    zh: "部分色块深浅顺序异常，建议核对梯度条方向或重测",
+    en: "Some patches are out of light-to-dark order. Check the strip direction or re-measure.",
+  },
+  calibration_warning_e_extrapolated: {
+    zh: "耗材偏透，1 mm 厚度还没完全盖住底色，耗材颜色是外推值",
+    en: "The filament is fairly translucent: 1 mm does not fully hide the backing, so its own colour is extrapolated.",
+  },
+  calibration_warning_white_on_white: {
+    zh: "白色耗材在白底上几乎看不出变化，已自动改用黑底条的数据来计算颜色和透光度",
+    en: "A white filament barely changes on the white backing, so colour and transmission come from the black strip.",
+  },
+  calibration_warning_opaque_first_layer: {
+    zh: "遮盖力极强，第 1 层（{layer}）起就几乎完全不透光",
+    en: "Very high hiding power: nearly opaque from the first layer ({layer}).",
+  },
+  calibration_warning_fluorescent: {
+    zh: "含荧光成分（{channels} 通道）：薄涂在白底上比裸白板更亮，普通 RGB 模型会略有偏差",
+    en: "Contains fluorescence ({channels} channel): thin layers on white look brighter than bare white, so the RGB model is slightly off.",
+  },
+  calibration_warning_channel_rmse: {
+    zh: "{channel} 通道拟合偏差偏大，建议复测异常色块或检查梯度条打印质量",
+    en: "{channel} channel fit error is high. Re-measure outlier patches or check the strip's print quality.",
+  },
+  calibration_warning_channel_e_limit: {
+    zh: "{channel} 通道颜色贴近纯黑/纯白边界，请确认测量时探头对准了色块",
+    en: "{channel} channel colour is at the pure black/white limit. Check that the probe was centred on the patch.",
+  },
+  calibration_warning_channel_few_points: {
+    zh: "{channel} 通道有效读数太少，请把缺的色块补测完整",
+    en: "{channel} channel has too few valid readings. Measure the missing patches.",
+  },
+  calibration_warning_channel_bright: {
+    zh: "耗材含荧光，最亮处超过纯白参考，实际打印可能比屏幕预览更亮",
+    en: "The filament is fluorescent and its brightest patch exceeds the white reference, so prints may look brighter than the preview.",
+  },
   mat_gradient_library_brand_label: {
     zh: "品牌",
     en: "Brand",
